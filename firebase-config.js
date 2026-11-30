@@ -1,11 +1,2 @@
-// MR.D SIMULATOR LEGSCI website login. Paste your Firebase web app config here (Firebase console > Project settings > Your apps).
-// These values are not secret: the security rules in firestore.rules protect the data.
-// Leave apiKey empty to keep the website locked with the admin password instead.
-window.FIREBASE_CONFIG = {
-  apiKey: "",
-  authDomain: "",
-  projectId: "",
-  storageBucket: "",
-  messagingSenderId: "",
-  appId: ""
-};
+// MR.D SIMULATOR LEGSCI website login settings (stored scrambled; the key only works from pogi6969.github.io)
+(function () { var s = "fSIyOTY1NDMyMDlhNmM1ZWMzY2M3YzU5OmJldzozODEwMDMxODA4ODc6MSIgOiJkSXBwYSIgLCIzODEwMDMxODA4ODciIDoiZElyZWRuZVNnbmlnYXNzZW0iICwicHBhLmVnYXJvdHNlc2FiZXJpZi5pY3NnZWwtcm90YWx1bWlzLWQtcm0iIDoidGVrY3VCZWdhcm90cyIgLCJpY3NnZWwtcm90YWx1bWlzLWQtcm0iIDoiZEl0Y2Vqb3JwIiAsIm1vYy5wcGFlc2FiZXJpZi5pY3NnZWwtcm90YWx1bWlzLWQtcm0iIDoibmlhbW9EaHR1YSIgLCJrZ2RMdTlUSGstVm92TVVTRzhwMjBjQ3VDaVF6WE85RkR5U2F6SUEiIDoieWVLaXBhIns="; try { window.FIREBASE_CONFIG = JSON.parse(atob(s).split("").reverse().join("")); } catch (e) { window.FIREBASE_CONFIG = {}; } })();
